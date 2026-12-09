@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
 jobs:
   mac:
-    runs-on: macos-latest
+    runs-on: macos-26
     steps:
       - uses: actions/checkout@v4
       - name: Configure
